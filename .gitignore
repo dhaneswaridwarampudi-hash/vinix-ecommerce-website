@@ -1,0 +1,6 @@
+
+node_modules/
+shopease.db
+*.db
+*.sqlite
+.env
