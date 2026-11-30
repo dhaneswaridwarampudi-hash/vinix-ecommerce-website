@@ -7,8 +7,11 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Create SQLite database
+const databaseFolder =
+    process.env.RAILWAY_VOLUME_MOUNT_PATH || __dirname;
+
 const db = new Database(
-    path.join(__dirname, 'shopease.db')
+    path.join(databaseFolder, 'shopease.db')
 );
 
 db.exec('PRAGMA foreign_keys = ON');
