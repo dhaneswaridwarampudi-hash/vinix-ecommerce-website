@@ -1,0 +1,22 @@
+
+{
+  "name": "vinix-ecommerce-website",
+  "version": "1.0.0",
+  "description": "Responsive E-Commerce Website built for VINIX Technologies Full Stack Development Internship",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "shopping-website",
+    "full-stack",
+    "vinix"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
